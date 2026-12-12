@@ -27,3 +27,10 @@ Folders
    notebooks       data cleaning and integration
    ML_Dev          ML code and summary outputs
    reports         data quality report
+
+Running the ML notebook (anomaly detection)
+   cd ML_Dev/Code
+   jupyter notebook isolation.ipynb      (then Run All)
+   or headless:
+   jupyter nbconvert --to notebook --execute isolation.ipynb --output isolation_out.ipynb
+   Input: ML_Dev/master_works_v2.csv (read as ../master_works_v2.csv, so run from ML_Dev/Code).
