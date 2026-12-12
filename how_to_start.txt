@@ -1,0 +1,29 @@
+HOW TO START - BE FY Project (MPLADS data analysis)
+
+1. Clone the repository
+   git clone https://github.com/shreyasvankhede/BE_FY_Project.git
+   cd BE_FY_Project
+
+2. Create and activate a virtual environment (Python 3.9+)
+   python -m venv venv
+   source venv/bin/activate        (Windows: venv\Scripts\activate)
+
+3. Install dependencies
+   pip install -r requirements.txt
+
+4. Start Jupyter
+   jupyter notebook
+
+5. Run the notebooks in this order
+   notebooks/work_completed_data_cleaning.ipynb
+   notebooks/work_recommended_data_cleaning.ipynb
+   notebooks/work_sanctioned_data_cleaning.ipynb
+   notebooks/01_integrating_data.ipynb     (builds data/processed/mplads_master_dataset.csv)
+   ML_Dev/Code/isolation.ipynb             (anomaly detection / ML)
+
+Folders
+   data/raw        original MPLADS CSV files
+   data/processed  cleaned and integrated datasets
+   notebooks       data cleaning and integration
+   ML_Dev          ML code and summary outputs
+   reports         data quality report
