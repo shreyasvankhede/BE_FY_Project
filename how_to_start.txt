@@ -18,7 +18,13 @@ HOW TO START - BE FY Project (MPLADS data analysis)
    python run_all.py
    (cleaning -> integration -> ML tables -> anomaly detection; executed copies go to executed_notebooks/)
 
-   Or run the steps manually, in this order
+6. Launch the UI (dashboard)
+   streamlit run app.py
+   then open http://localhost:8501
+   Pages: Overview, Flagged works (ML), MP fund utilisation, Vendors, Browse all works.
+   (Run step 5 first so the data files exist.)
+
+   Or run the pipeline steps manually, in this order
    notebooks/work_completed_data_cleaning.ipynb
    notebooks/work_recommended_data_cleaning.ipynb
    notebooks/work_sanctioned_data_cleaning.ipynb
