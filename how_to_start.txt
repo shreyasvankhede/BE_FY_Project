@@ -16,7 +16,9 @@ HOW TO START - BE FY Project (MPLADS data analysis)
 
 5. Run everything with ONE command (recommended)
    python run_all.py
-   (cleaning -> integration -> ML tables -> anomaly detection; executed copies go to executed_notebooks/)
+   (cleaning -> integration -> ML tables -> anomaly detection -> opens the dashboard at http://localhost:8501)
+   Use  python run_all.py --no-ui  to run the pipeline without the dashboard.
+   Executed notebook copies go to executed_notebooks/.
 
 6. Launch the UI (dashboard)
    streamlit run app.py
