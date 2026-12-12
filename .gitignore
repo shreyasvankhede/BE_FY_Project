@@ -46,3 +46,4 @@ node_modules/
 
 # Ignore the Proj folder
 Proj/
+executed_notebooks/

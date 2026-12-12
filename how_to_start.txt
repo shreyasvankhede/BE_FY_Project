@@ -14,12 +14,17 @@ HOW TO START - BE FY Project (MPLADS data analysis)
 4. Start Jupyter
    jupyter notebook
 
-5. Run the notebooks in this order
+5. Run everything with ONE command (recommended)
+   python run_all.py
+   (cleaning -> integration -> ML tables -> anomaly detection; executed copies go to executed_notebooks/)
+
+   Or run the steps manually, in this order
    notebooks/work_completed_data_cleaning.ipynb
    notebooks/work_recommended_data_cleaning.ipynb
    notebooks/work_sanctioned_data_cleaning.ipynb
    notebooks/01_integrating_data.ipynb     (builds data/processed/mplads_master_dataset.csv)
-   ML_Dev/Code/isolation.ipynb             (anomaly detection / ML)
+   python ML_Dev/Code/merge_mplads_raw.py  (builds ML_Dev/master_works_v2.csv, mp_summary.csv, vendor_summary.csv)
+   ML_Dev/Code/isolation.ipynb             (anomaly detection -> ML_Dev/flagged_works.csv)
 
 Folders
    data/raw        original MPLADS CSV files
